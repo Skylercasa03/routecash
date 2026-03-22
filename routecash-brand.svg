@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title desc">
+  <title id="title">RouteCash brand graphic</title>
+  <desc id="desc">A professional brand image for RouteCash with a stylized route, dollar symbol, and wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1d16" />
+      <stop offset="100%" stop-color="#13281d" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ef0b7" />
+      <stop offset="100%" stop-color="#f6d365" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="720" height="320" rx="36" fill="url(#bg)" />
+  <circle cx="120" cy="72" r="88" fill="rgba(246,211,101,0.08)" />
+  <circle cx="628" cy="274" r="116" fill="rgba(110,240,183,0.08)" />
+
+  <g transform="translate(56 58)">
+    <rect width="170" height="170" rx="42" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" />
+    <path d="M40 112c0-31 25-56 56-56h74v104H96c-31 0-56-25-56-56Z" fill="none" stroke="url(#accent)" stroke-width="10" stroke-linejoin="round" filter="url(#glow)" />
+    <path d="M102 74h24c12 0 21 8 21 19 0 11-9 19-21 19H97m0 0h31c12 0 21 8 21 19 0 11-9 19-21 19h-26m11-95v104" fill="none" stroke="url(#accent)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="47" cy="111" r="7" fill="#f6d365" />
+    <circle cx="168" cy="109" r="7" fill="#6ef0b7" />
+  </g>
+
+  <g transform="translate(266 92)">
+    <text x="0" y="56" fill="#f7fff9" font-size="64" font-weight="800" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="-1.2">
+      RouteCash
+    </text>
+    <text x="2" y="98" fill="#d6ffe7" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, sans-serif" letter-spacing="3">
+      DRIVER CASHFLOW CONTROL
+    </text>
+    <text x="2" y="150" fill="#9db9aa" font-size="24" font-family="Avenir Next, Segoe UI, sans-serif">
+      Mileage, offers, receipts, and route profit clarity
+    </text>
+    <g transform="translate(0 178)">
+      <rect width="144" height="40" rx="20" fill="rgba(110,240,183,0.12)" />
+      <text x="21" y="26" fill="#cffff0" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, sans-serif">
+        Soft Launch
+      </text>
+    </g>
+  </g>
+</svg>
